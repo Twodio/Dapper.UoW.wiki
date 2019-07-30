@@ -4,7 +4,7 @@ Welcome to the Dapper.UoW wiki!
 
 petrhaus's repository had a very simple logic that would work in all the possible cases i could imagine for my next project and was well organized as i expected it to be, the only problem was the lazy loading and his transient exception that i didn't need - at first.
 
-#### first stage
+#### first stage ([removed temporarily](https://github.com/Twodio/Dapper.UoW/wiki/Changelog/_edit#fifth-stage-a-new-branch-was-created))
 
 After checking the repository and my goal, i decided that i would implement [exponential backoff](https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/implement-resilient-applications/explore-custom-http-call-retries-exponential-backoff) from microsoft's page, as they are the same. Got some backlashes but i managed to work it out.
 
