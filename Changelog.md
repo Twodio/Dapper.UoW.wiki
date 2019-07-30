@@ -24,3 +24,9 @@ I kept the base repository structure, removed all the methods except those requi
 #### fourth stage (implement my last changes)
 
 - Changed the IUnitOfWork and ICommand Interfaces.
+
+#### fifth stage (a new branch was created)
+
+The branch "cleanv1" was created. The Transcient Exception Handler wasn't working as i expected it to be, anyways it was a lightweight implementation of what it really is, furthermore i'll be implementing a better one (as good i can make it fit into my code, without using another 3rd party library).
+
+Also, i'm adding some documentation. The code is still very simple, but it's always better to add some while it's still easy.
